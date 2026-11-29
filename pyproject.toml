@@ -1,9 +1,11 @@
 [project]
 name = "varasto"
 version = "0.1.0"
-description = ""
+description = "Warehouse inventory application with a Flask web interface"
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "flask>=3.1.0",
+]
 
 [dependency-groups]
 dev = [
